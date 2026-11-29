@@ -1,0 +1,8 @@
+{
+  "name": "@paratel/demo-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node dist/apps/demo-bot/src/index.js" },
+  "dependencies": { "@paratel/core": "0.1.0", "@paratel/storage-sqlite": "0.1.0", "@paratel/adapter-grammy": "0.1.0" }
+}

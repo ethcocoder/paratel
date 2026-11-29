@@ -1,0 +1,8 @@
+{
+  "name": "@paratel/adapter-grammy",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": { ".": { "types": "./src/index.ts", "default": "./src/index.ts" } },
+  "peerDependencies": { "grammy": ">=1.30.0" },
+  "dependencies": { "@paratel/core": "0.1.0" }
+}
