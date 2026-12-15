@@ -1,6 +1,12 @@
 node_modules/
 dist/
+coverage/
+data/
 *.sqlite
 *.sqlite-wal
 *.sqlite-shm
+*.tsbuildinfo
 .env
+bot.log
+*.log
+.DS_Store

@@ -1,0 +1,19 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@paratel/core": ["./packages/core/src/index.ts"],
+      "@paratel/storage-sqlite": ["./packages/storage-sqlite/src/index.ts"],
+      "@paratel/adapter-grammy": ["./packages/adapter-grammy/src/index.ts"]
+    }
+  },
+  "include": [
+    "packages/**/src/**/*.ts",
+    "apps/**/src/**/*.ts",
+    "tests/**/*.ts",
+    "vitest.config.ts"
+  ]
+}

@@ -1,8 +1,16 @@
 {
   "name": "@paratel/demo-bot",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "scripts": { "start": "node dist/apps/demo-bot/src/index.js" },
-  "dependencies": { "@paratel/core": "0.1.0", "@paratel/storage-sqlite": "0.1.0", "@paratel/adapter-grammy": "0.1.0" }
+  "main": "./dist/index.js",
+  "scripts": {
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@paratel/adapter-grammy": "0.2.0",
+    "@paratel/core": "0.2.0",
+    "@paratel/storage-sqlite": "0.2.0",
+    "grammy": "^1.30.0"
+  }
 }

@@ -1,15 +1,26 @@
 {
   "name": "paratel",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A swappable Telegram chat viewport and persistent session engine for AI agents.",
   "license": "MIT",
   "type": "module",
-  "workspaces": ["packages/*", "apps/*"],
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
   "scripts": {
-    "build": "tsc -p tsconfig.json",
+    "build": "tsc -b && node scripts/copy-assets.mjs",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit",
     "test": "vitest run",
-    "typecheck": "tsc -p tsconfig.json --noEmit"
+    "test:watch": "vitest",
+    "smoke": "npm run build && node scripts/smoke.mjs",
+    "prestart": "npm run build",
+    "start": "node --env-file-if-exists=.env apps/demo-bot/dist/index.js",
+    "clean": "node scripts/clean.mjs"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
